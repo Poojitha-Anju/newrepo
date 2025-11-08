@@ -1,2 +1,11 @@
 DevOps is a practice that combines development and operations to deliver software faster and with better reliability.
 
+Version control
+
+Git
+
+GitHub
+
+GitLab
+
+Bitbucket
