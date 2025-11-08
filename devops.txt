@@ -24,3 +24,7 @@ CircleCI
 
 Travis CI
 
+
+
+
+A teammate accidentally deletes important code and pushes it to the remote repository. How would you use Git to recover the lost code using the reset or revert command?
