@@ -9,3 +9,18 @@ GitHub
 GitLab
 
 Bitbucket
+
+
+
+Continuous Integration and Continuous Deployment (CI/CD)
+
+Jenkins
+
+GitHub Actions
+
+GitLab CI
+
+CircleCI
+
+Travis CI
+
